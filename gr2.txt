@@ -1,0 +1,3 @@
+S->ST|[EPS]
+T->Rb
+R->aR|[EPS]
